@@ -24,13 +24,13 @@ Profile Switching  |    Y    |      Y       |  Y  |    Y    |        N      |   
 QR Code Scan       |    Y    |      Y       |  Y  |    Y    |        Y      |     Y
 QR Code Generation |    Y    |      Y       |  Y  |    N    |        N      |     Y
 
-[Python]: https://github.com/shadowsocks/shadowsocks
-[libev]: https://github.com/shadowsocks/shadowsocks-libev
-[Go]: https://github.com/shadowsocks/shadowsocks-go
-[node.js]: https://github.com/shadowsocks/shadowsocks-nodejs
-[Windows]: https://github.com/shadowsocks/shadowsocks-csharp
-[ShadowsocksX]: https://github.com/shadowsocks/shadowsocks-iOS
+[Python]: https://github.com/cr0sswall/shadowsocks
+[libev]: https://github.com/cr0sswall/shadowsocks-libev
+[Go]: https://github.com/cr0sswall/shadowsocks-go
+[node.js]: https://github.com/cr0sswall/shadowsocks-nodejs
+[Windows]: https://github.com/cr0sswall/shadowsocks-csharp
+[ShadowsocksX]: https://github.com/cr0sswall/shadowsocks-iOS
 [qt5]: https://github.com/librehat/shadowsocks-qt5
-[Android]: https://github.com/shadowsocks/shadowsocks-android
-[iOS App Store]: https://github.com/shadowsocks/shadowsocks-iOS
+[Android]: https://github.com/cr0sswall/shadowsocks-android
+[iOS App Store]: https://github.com/cr0sswall/shadowsocks-iOS
 [iOS Cydia]: https://github.com/linusyang/MobileShadowSocks

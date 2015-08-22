@@ -10,4 +10,4 @@ Unlike SSL and VPN, Shadowsocks is designed for protocol anonymity, which means
 its main objective is to make firewalls deployed on routers hard to tell Shadowsocks
 from normal traffic.
 
-If you need data securify, you can [wrap SSL or VPN inside Shadowsocks](https://github.com/shadowsocks/shadowsocks/wiki/Connect-to-OpenVPN-over-Shadowsocks).
+If you need data securify, you can [wrap SSL or VPN inside Shadowsocks](https://github.com/cr0sswall/shadowsocks/wiki/Connect-to-OpenVPN-over-Shadowsocks).
