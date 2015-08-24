@@ -1,2 +1,2 @@
-| [Download](https://github.com/cr0sswall/shadowsocks/wiki/Ports-and-Clients) | [Tutorial](https://github.com/cr0sswall/shadowsocks/blob/master/README.md) | [Wiki](https://github.com/cr0sswall/shadowsocks/wiki) | [Troubleshooting](https://github.com/cr0sswall/shadowsocks/wiki/Troubleshooting) |
+| [Download](https://github.com/WeShadowsocks/shadowsocks/wiki/Ports-and-Clients) | [Tutorial](https://github.com/WeShadowsocks/shadowsocks/blob/master/README.md) | [Wiki](https://github.com/WeShadowsocks/shadowsocks/wiki) | [Troubleshooting](https://github.com/WeShadowsocks/shadowsocks/wiki/Troubleshooting) |
 --- | --- | --- | --- 

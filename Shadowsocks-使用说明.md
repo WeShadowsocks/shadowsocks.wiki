@@ -90,27 +90,27 @@ Bugs and Issues
 * [Mailing list]
 
 
-[Android]:           https://github.com/cr0sswall/shadowsocks-android
+[Android]:           https://github.com/WeShadowsocks/shadowsocks-android
 [Build Status]:      https://img.shields.io/travis/shadowsocks/shadowsocks/master.svg?style=flat
-[Chinese Readme]:    https://github.com/cr0sswall/shadowsocks/wiki/Shadowsocks-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E
-[配置文件]:     https://github.com/cr0sswall/shadowsocks/wiki/Configuration-via-Config-File
+[Chinese Readme]:    https://github.com/WeShadowsocks/shadowsocks/wiki/Shadowsocks-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E
+[配置文件]:     https://github.com/WeShadowsocks/shadowsocks/wiki/Configuration-via-Config-File
 [Coverage Status]:   https://jenkins.shadowvpn.org/result/shadowsocks
 [Coverage]:          https://jenkins.shadowvpn.org/job/Shadowsocks/ws/htmlcov/index.html
 [Debian sid]:        https://packages.debian.org/unstable/python/shadowsocks
-[iOS]:               https://github.com/cr0sswall/shadowsocks-iOS/wiki/Help
-[Issue Tracker]:     https://github.com/cr0sswall/shadowsocks/issues?state=open
-[TCP Fast Open]:     https://github.com/cr0sswall/shadowsocks/wiki/TCP-Fast-Open
-[在 Windows 上安装服务端]: https://github.com/cr0sswall/shadowsocks/wiki/Install-Shadowsocks-Server-on-Windows
+[iOS]:               https://github.com/WeShadowsocks/shadowsocks-iOS/wiki/Help
+[Issue Tracker]:     https://github.com/WeShadowsocks/shadowsocks/issues?state=open
+[TCP Fast Open]:     https://github.com/WeShadowsocks/shadowsocks/wiki/TCP-Fast-Open
+[在 Windows 上安装服务端]: https://github.com/WeShadowsocks/shadowsocks/wiki/Install-Shadowsocks-Server-on-Windows
 [Mailing list]:      https://groups.google.com/group/shadowsocks
-[OpenWRT]:           https://github.com/cr0sswall/openwrt-shadowsocks
-[OS X]:              https://github.com/cr0sswall/shadowsocks-iOS/wiki/Shadowsocks-for-OSX-Help
+[OpenWRT]:           https://github.com/WeShadowsocks/openwrt-shadowsocks
+[OS X]:              https://github.com/WeShadowsocks/shadowsocks-iOS/wiki/Shadowsocks-for-OSX-Help
 [PyPI]:              https://pypi.python.org/pypi/shadowsocks
 [PyPI version]:      https://img.shields.io/pypi/v/shadowsocks.svg?style=flat
 [Travis CI]:         https://travis-ci.org/shadowsocks/shadowsocks
-[Troubleshooting]:   https://github.com/cr0sswall/shadowsocks/wiki/Troubleshooting
-[Wiki]:              https://github.com/cr0sswall/shadowsocks/wiki
-[Windows]:           https://github.com/cr0sswall/shadowsocks-windows/wiki/Shadowsocks-Windows-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E
+[Troubleshooting]:   https://github.com/WeShadowsocks/shadowsocks/wiki/Troubleshooting
+[Wiki]:              https://github.com/WeShadowsocks/shadowsocks/wiki
+[Windows]:           https://github.com/WeShadowsocks/shadowsocks-windows/wiki/Shadowsocks-Windows-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E
 [Digital Ocean]:     https://www.digitalocean.com/?refcode=b1cddd149721
 [Linode]:            https://www.linode.com/?r=e7932c8b03f9abc8aab71663b90b689a676402d1
-[hybla]:             https://github.com/cr0sswall/shadowsocks/wiki/Optimizing-Shadowsocks
+[hybla]:             https://github.com/WeShadowsocks/shadowsocks/wiki/Optimizing-Shadowsocks
 [Bandwagon Host]:    https://bandwagonhost.com/aff.php?pid=19

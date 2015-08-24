@@ -25,10 +25,10 @@ Generate via GUI clients
 ========================
 
 You can also generate QR Codes from some GUI clients:
-- [Shadowsocks for Windows](https://github.com/cr0sswall/shadowsocks-csharp)
-- [Shadowsocks for OS X](https://github.com/cr0sswall/shadowsocks-iOS/wiki/Shadowsocks-for-OSX-Help)
+- [Shadowsocks for Windows](https://github.com/WeShadowsocks/shadowsocks-windows)
+- [Shadowsocks for OS X](https://github.com/WeShadowsocks/shadowsocks-iOS/wiki/Shadowsocks-for-OSX-Help)
 - [Shadowsocks-Qt5](https://github.com/librehat/shadowsocks-qt5)
-- [Shadowsocks GUI](https://github.com/cr0sswall/shadowsocks-gui)
+- [Shadowsocks GUI](https://github.com/WeShadowsocks/shadowsocks-gui)
 
 ![image](https://cloud.githubusercontent.com/assets/1073082/4605261/a345d9d4-51d6-11e4-94e8-a13a987567e7.png)
 

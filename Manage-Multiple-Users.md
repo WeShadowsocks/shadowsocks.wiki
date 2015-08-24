@@ -1,6 +1,6 @@
 If you want to build a user management system, Shadowsocks provides an API that allows you to add/remove ports on the fly, as well as get transfer statistics from Shadowsocks.
 
-If you simply want to add multiple users without changing them on the fly, you can check [this tutorial](https://github.com/cr0sswall/shadowsocks/wiki/Configure-Multiple-Users).
+If you simply want to add multiple users without changing them on the fly, you can check [this tutorial](https://github.com/WeShadowsocks/shadowsocks/wiki/Configure-Multiple-Users).
 
 Notice: only Python and libev versions support this feature.
 
@@ -17,7 +17,7 @@ ssserver --manager-address 127.0.0.1:6001 -c tests/server-multi-passwd.json
 
 For security reasons, you should use Unix sockets.
 
-When manager is enabled, [workers](https://github.com/cr0sswall/shadowsocks/wiki/Workers) and [graceful restart](https://github.com/cr0sswall/shadowsocks/wiki/Graceful-shutdown-and-restart) are disabled.
+When manager is enabled, [workers](https://github.com/WeShadowsocks/shadowsocks/wiki/Workers) and [graceful restart](https://github.com/WeShadowsocks/shadowsocks/wiki/Graceful-shutdown-and-restart) are disabled.
 
 Protocol
 --------

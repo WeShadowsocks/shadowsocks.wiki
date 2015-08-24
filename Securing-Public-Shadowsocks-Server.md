@@ -1,6 +1,6 @@
 If you share your server with strangers, you need to be careful. The numbers used below are just examples.
 
-1. [Optimize your server](https://github.com/cr0sswall/shadowsocks/wiki/Optimizing-Shadowsocks)
+1. [Optimize your server](https://github.com/WeShadowsocks/shadowsocks/wiki/Optimizing-Shadowsocks)
 
 2. Limit bandwidth
 
@@ -16,9 +16,9 @@ If you share your server with strangers, you need to be careful. The numbers use
 
         apt-get install denyhosts
 
-5. [Prevent Shadowsocks password cracking](https://github.com/cr0sswall/shadowsocks/wiki/Ban-Brute-Force-Crackers)
+5. [Prevent Shadowsocks password cracking](https://github.com/WeShadowsocks/shadowsocks/wiki/Ban-Brute-Force-Crackers)
 
-6. [Block connection to localhost](https://github.com/cr0sswall/shadowsocks/wiki/Block-Connection-to-localhost)
+6. [Block connection to localhost](https://github.com/WeShadowsocks/shadowsocks/wiki/Block-Connection-to-localhost)
 
 7. Run Shadowsocks server as nonroot user
 

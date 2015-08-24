@@ -14,4 +14,4 @@ You can use different passwords on different ports like this:
         "method": "aes-256-cfb"
     }
 
-If you want to build a user management system, check the [Manager API](https://github.com/cr0sswall/shadowsocks/wiki/Manage-Multiple-Users).
+If you want to build a user management system, check the [Manager API](https://github.com/WeShadowsocks/shadowsocks/wiki/Manage-Multiple-Users).
